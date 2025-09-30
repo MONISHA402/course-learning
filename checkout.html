@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="logo.png" alt="Webwave Logo">
+        <span>webwave</span>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search courses">
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+
+        <!-- Courses with dropdown -->
+        <div class="dropdown">
+          <a href="course.html" class="dropbtn">Courses</a>
+          <div class="dropdown-content">
+            <div class="mega-menu">
+              <div>
+                <h4>Explore Roles</h4>
+                <a href="#">Data Analyst</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Cyber Security Analyst</a>
+                <a href="#">Data Scientist</a>
+                <a href="#">Business Intelligence Analyst</a>
+                <a href="#">Digital Marketing Specialist</a>
+                <a href="#">UI / UX Designer</a>
+                <a href="#">Machine Learning Engineer</a>
+                <a href="#">Social Media Specialist</a>
+                <a href="#">Computer Support Specialist</a>
+              </div>
+
+              <div>
+                <h4>Explore Categories</h4>
+                <a href="#">Business</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Life Sciences</a>
+                <a href="#">Physical Science and Engineering</a>
+                <a href="#">Personal Development</a>
+                <a href="#">Social Sciences</a>
+                <a href="#">Language Learning</a>
+                <a href="#">Arts and Humanities</a>
+              </div>
+
+              <div>
+                <h4>Earn a professional certificate</h4>
+                <a href="#">Business</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <h4>In-Demand Careers</h4>
+                <a href="#">Data Scientist</a>
+                <a href="#">Full Stack Web Developer</a>
+                <a href="#">Cloud Engineer</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Game Developer</a>
+                <a href="#">See all Career Accelerators</a>
+              </div>
+
+              <div>
+                <h4>Explore Trending Skills</h4>
+                <a href="#">Python</a>
+                <a href="#">Artificial Intelligence</a>
+                <a href="#">Excel</a>
+                <a href="#">Machine Learning</a>
+                <a href="#">SQL</a>
+                <a href="#">Project Management</a>
+                <a href="#">Power BI</a>
+                <a href="#">Marketing</a>
+                
+                <h4>Subjects</h4>
+                <a href="#">Cloud computing</a>
+                <a href="#">Code foundations</a>
+                <a href="#">Cybersecurity</a>
+                <a href="#">Data visualization</a>
+                <a href="#">Developer tools</a>
+                <a href="#">DevOps</a>
+                <a href="#">Game development</a>
+                <a href="#">Math</a>
+                <a href="#">Mobile development</a>
+                <a href="#">Web design</a>
+                <a href="#">Web development</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="live.html">Live Learning</a>
+        <a href="planandpricing.html">Plans & Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-buttons">
+        <a href="#" id="openLoginModal"  class="btn login">Log In</a>
+        <a href="#" id="opensigninModal"  class="btn signup">Sign Up</a>
+      </div>
+    </div>
+
+      <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="image/IMG_20250630_210212_057-removebg-preview.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>Log in to continue your learning journey</h2>
+
+          <input type="email" placeholder="Enter email" required>
+
+          <button class="continue-btn">
+            📧 Continue With Mail
+          </button>
+
+          <div class="divider">
+            <span>Other Log in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+          <p class="signup-text">
+            Don’t Have an account? <a href="#">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- sign in Modal -->
+  <div id="signinModal" class="modal">
+    <div class="modal-content">
+      <span class="signinclose">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="login-illustration.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>sign in to continue your learning journey</h2>
+
+          <label for="First Name">First Name*</label><br>
+          <input type="text" placeholder="Enter the First Name" required>
+
+          <label for="Last Name">Last Name*</label><br>
+          <input type="text" placeholder="Enter the Last Name" required>
+
+          <label for="Email">Email*</label><br>
+          <input type="email" placeholder="Enter Email id" required>
+
+          <button class="continue-btn">
+            Sign In
+          </button>
+           <p class="signup-text">
+            Already  Have an account? <a href="#">Login</a>
+          </p>
+          <div class="divider">
+            <span>Other Sign in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+         
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </header>
+
+  <div class="checkout-container">
+    <div class="payment-options">
+      <h2>Checkout</h2>
+      <p>All fields are required</p>
+      <div class="payment-icons">
+        <img src="image/pngimg.com - paypal_PNG7.png" alt="PayPal">
+        <img src="image/images.png" alt="Net Banking">
+        <img src="image/visa-logo-png_seeklogo-198364.png" alt="Visa">
+        <img src="image/360_F_560501607_x7crxqBWbmbgK2k8zOL0gICbIbK9hP6y.jpg" alt="UPI">
+      </div>
+      <div class="btn-group">
+       <a href="dataanalytic.html"style="text-decoration: none;"> <button class="btn back-btn">Back</button></a>
+        <button class="btn pay-btn" id="makePayment">Make payment</button>
+      </div>
+    </div>
+
+    <div class="order-summary">
+      <h3>IBM Data Analyst Professional Certificate</h3>
+      <p class="remove"><a href="#">Remove from Cart</a></p>
+      <hr>
+      <div class="price-details">
+        <p>3 Months of Access:</p>
+        <p><b>₹8,418</b></p>
+      </div>
+      <hr>
+      <button class="btn small-btn" id="payBtn">Pay</button>
+    </div>
+  </div>
+
+  <!-- Confirmation Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2>✅ Thank you for choosing us</h2>
+      <p>Congrats! Start your new learning with us.<br>
+         Material and meeting link will be sent to your personal email.<br><br>
+         <b>Your class will start at Jul 28th, 2025</b>
+      </p>
+      <button class="btn close-btn" id="closePopup">Back</button>
+    </div>
+  </div>
+<!-- footer -->
+ <div class="footer">
+
+    <div class="footer-column">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>In-Demand courses</h4>
+        <a href="#">Data Scientist</a>
+        <a href="#">Data Analyst</a>
+        <a href="#">Cloud Engineer</a>
+        <a href="#">Product Manager</a>
+        <a href="#">Digital Marketer</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Subjects</h4>
+        <a href="#">IT · Computing</a>
+        <a href="#">Data Science</a>
+        <a href="#">Business</a>
+        <a href="#">Language Learning</a>
+        <a href="#">Personal Development</a>
+        <a href="#">Arts · Humanities</a>
+        <a href="#">Social Sciences</a>
+        <a href="#">Health</a>
+        <a href="#">Math · Logic</a>
+        <a href="#">Web Development</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Discover Websense</h4>
+        <a href="#">Teach on Websense</a>
+        <a href="#">Get the app</a>
+        <a href="#">Help center</a>
+        <a href="#">Partners</a>
+        <a href="#">Affiliates</a>
+        <a href="#">FAQs</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Legal & Accessibility</h4>
+        <a href="#">Accessibility support</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms</a>
+    </div>
+</div>
+
+ 
+
+  <script>
+
+    // learners
+    const slider = document.getElementById('slider');
+
+    function scrollSlider(direction) {
+      const scrollAmount = 320; // card width + gap
+      slider.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+    }
+
+
+    // Modal JS login signin
+    const modal = document.getElementById("loginModal");
+    const openBtn = document.getElementById("openLoginModal");
+    const closeBtn = document.querySelector(".close");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+    window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; }
+
+    // signin
+    // Modal JS login signin
+    const smodal = document.getElementById("signinModal");
+    const sopenBtn = document.getElementById("opensigninModal");
+    const scloseBtn = document.querySelector(".signinclose");
+
+    sopenBtn.onclick = () => smodal.style.display = "flex";
+    scloseBtn.onclick = () => smodal.style.display = "none";
+    window.onclick = (e) => { if (e.target === smodal) smodal.style.display = "none"; }
+
+    // checkout
+const popup = document.getElementById("popup");
+const payBtn = document.getElementById("payBtn");
+const makePaymentBtn = document.getElementById("makePayment");
+const closePopup = document.getElementById("closePopup");
+
+// Open popup when clicking Pay or Make payment
+payBtn.addEventListener("click", () => {
+  popup.style.display = "flex";
+});
+
+makePaymentBtn.addEventListener("click", () => {
+  popup.style.display = "flex";
+});
+
+// Close popup
+closePopup.addEventListener("click", () => {
+  popup.style.display = "none";
+});
+
+  </script>
+</body>
+</html>

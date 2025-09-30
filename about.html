@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Webwave</title>
+  <link rel="stylesheet" href="css/about.css">
+  
+</head>
+<body>
+<!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="image/IMG_20250630_203827_175-removebg-preview.png"style="width: 200px;height:180px;" alt="Webwave Logo">
+        
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search courses">
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+
+        <!-- Courses with dropdown -->
+        <div class="dropdown">
+          <a href="course.html" class="dropbtn">Courses</a>
+          <div class="dropdown-content">
+            <div class="mega-menu">
+              <div>
+                <h4>Explore Roles</h4>
+                <a href="#">Data Analyst</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Cyber Security Analyst</a>
+                <a href="#">Data Scientist</a>
+                <a href="#">Business Intelligence Analyst</a>
+                <a href="#">Digital Marketing Specialist</a>
+                <a href="#">UI / UX Designer</a>
+                <a href="#">Machine Learning Engineer</a>
+                <a href="#">Social Media Specialist</a>
+                <a href="#">Computer Support Specialist</a>
+              </div>
+
+              <div>
+                <h4>Explore Categories</h4>
+                <a href="#">Business</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Life Sciences</a>
+                <a href="#">Physical Science and Engineering</a>
+                <a href="#">Personal Development</a>
+                <a href="#">Social Sciences</a>
+                <a href="#">Language Learning</a>
+                <a href="#">Arts and Humanities</a>
+              </div>
+
+              <div>
+                <h4>Earn a professional certificate</h4>
+                <a href="#">Business</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <h4>In-Demand Careers</h4>
+                <a href="#">Data Scientist</a>
+                <a href="#">Full Stack Web Developer</a>
+                <a href="#">Cloud Engineer</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Game Developer</a>
+                <a href="#">See all Career Accelerators</a>
+              </div>
+
+              <div>
+                <h4>Explore Trending Skills</h4>
+                <a href="#">Python</a>
+                <a href="#">Artificial Intelligence</a>
+                <a href="#">Excel</a>
+                <a href="#">Machine Learning</a>
+                <a href="#">SQL</a>
+                <a href="#">Project Management</a>
+                <a href="#">Power BI</a>
+                <a href="#">Marketing</a>
+                
+                <h4>Subjects</h4>
+                <a href="#">Cloud computing</a>
+                <a href="#">Code foundations</a>
+                <a href="#">Cybersecurity</a>
+                <a href="#">Data visualization</a>
+                <a href="#">Developer tools</a>
+                <a href="#">DevOps</a>
+                <a href="#">Game development</a>
+                <a href="#">Math</a>
+                <a href="#">Mobile development</a>
+                <a href="#">Web design</a>
+                <a href="#">Web development</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="live.html">Live Learning</a>
+        <a href="planandpricing.html">Plans & Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-buttons">
+        <a href="#" id="openLoginModal"  class="btn login">Log In</a>
+        <a href="#" id="opensigninModal"  class="btn signup">Sign Up</a>
+      </div>
+    </div>
+
+      <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="image/image.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>Log in to continue your learning journey</h2>
+
+          <input type="email" placeholder="Enter email" required>
+
+          <button class="continue-btn">
+            📧 Continue With Mail
+          </button>
+
+          <div class="divider">
+            <span>Other Log in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+          <p class="signup-text">
+            Don’t Have an account? <a href="#">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- sign in Modal -->
+  <div id="signinModal" class="modal">
+    <div class="modal-content">
+      <span class="signinclose">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="image/image.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>sign in to continue your learning journey</h2>
+
+          <label for="First Name">First Name*</label><br>
+          <input type="text" placeholder="Enter the First Name" required>
+
+          <label for="Last Name">Last Name*</label><br>
+          <input type="text" placeholder="Enter the Last Name" required>
+
+          <label for="Email">Email*</label><br>
+          <input type="email" placeholder="Enter Email id" required>
+
+          <button class="continue-btn">
+            Sign In
+          </button>
+           <p class="signup-text">
+            Already  Have an account? <a href="#">Login</a>
+          </p>
+          <div class="divider">
+            <span>Other Sign in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+         
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </header>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to where possibilities begin</h1>
+      
+    </div>
+    <div class="hero-section">
+    <div class="shape"></div>
+     <img src="image/IMG_20250702_143953_614-removebg-preview.png" alt="Team Image">
+    </div>
+  </section>
+  <div style="margin-top: -40px;margin-left: 550px; padding: 0.8rem 1.5rem;width: 450px;height: 50px; background: black; color: white; border-radius: 5px; text-decoration: none;font-weight: bold;text-align: center;">Check Our Latest Company News</div>
+      <p style="text-align: center;font-size: 1.8rem;margin: 55px;"><strong>Skills are the key to unlocking potential</strong><br> Whether you want to learn a new topic or reskill your team, we are here to help you take the right step.</p>
+
+  <!-- Highlight Section -->
+  <section class="highlight">
+    <img src="image/IMG_20250703_131534_682.jpg" alt="Smiling woman">
+    <div class="highlight-text">
+      <h2 style="font-size: 2.2rem;color: white;">Where it takes a village</h2>
+      <p style="font-size: 1.7rem; color: white;">When Angela switched careers from support to development, she had more to figure out. Webwave helped her learn with the support of a diverse community.</p>
+    </div>
+  </section>
+
+  
+
+  <!-- Stats Section -->
+  <section class="stats" style="background-color: rgb(1, 94, 1);color: white;">
+    <h2>Creating Impact Around the World</h2>
+   <p>with our global catalog spanning the latest skills and topics,people and<br>organizations everywhere are able to adapt to change and thirve. </p>
+    <h2>Our Global Impact</h2>
+    <div class="stats-grid">
+      <div class="stats-box"><h3>79M+</h3><p>Learners</p></div>
+      <div class="stats-box"><h3>85K+</h3><p>Instructors</p></div>
+      <div class="stats-box"><h3>250K+</h3><p>Courses</p></div>
+      
+    </div>
+    <div class="stats-grid">
+      <div class="stats-box"><h3>1.1B+</h3><p>Course enrollment</p></div>
+      <div class="stats-box"><h3>17K+</h3><p>Enterprise customers</p></div>
+      
+      
+    </div>
+     <div class="stats-grid">
+      <div class="stats-box"><h3>75</h3><p>Languages</p></div>
+      
+      
+      
+    </div>
+  </section>
+
+  <div style="font-size: 1.5rem;margin: 30px;">We help organizatoins of all types and sizes prepare for the path ahead - Wherever it leads. Our curated<br>collection of nusiness and technical courses help companies,governments, and nonprofits go further by<br>placing learning at the center of their strategies.</div>
+
+  <!-- Our Story Section -->
+  <section class="story">
+    <div class="story-text" style="font-size: 1.8rem; color: white;">
+      <h3>Our Story</h3>
+      <p>Webwave was founded with the mission to bring high-quality education to everyone, everywhere. Our platform connects millions of learners to top instructors and organizations worldwide.</p>
+      <p>Today, we offer courses in multiple languages, covering a wide range of skills, helping learners and organizations stay ahead in a rapidly changing world.</p>
+    </div>
+    <div class="story-images">
+      <img src="image/IMG_20250703_131516_779.jpg" alt="Founder 1" style="width: 250px;margin-left: 120px; ">
+      <img src="image/IMG_20250703_133052_549.jpg" alt="Founder 2"style="width: 250px; ">
+      <img src="image/IMG_20250703_131408_323.jpg" alt="Founder 1" style="width: 250px;margin-left: 320px; margin-top: -270px; ">
+    </div>
+
+    <div class="circle" style="margin-left: -550px;">
+      <p>Certified</p></div>
+  </section>
+<!-- footer -->
+ <div class="footer">
+
+    <div class="footer-column">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>In-Demand courses</h4>
+        <a href="#">Data Scientist</a>
+        <a href="#">Data Analyst</a>
+        <a href="#">Cloud Engineer</a>
+        <a href="#">Product Manager</a>
+        <a href="#">Digital Marketer</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Subjects</h4>
+        <a href="#">IT · Computing</a>
+        <a href="#">Data Science</a>
+        <a href="#">Business</a>
+        <a href="#">Language Learning</a>
+        <a href="#">Personal Development</a>
+        <a href="#">Arts · Humanities</a>
+        <a href="#">Social Sciences</a>
+        <a href="#">Health</a>
+        <a href="#">Math · Logic</a>
+        <a href="#">Web Development</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Discover Websense</h4>
+        <a href="#">Teach on Websense</a>
+        <a href="#">Get the app</a>
+        <a href="#">Help center</a>
+        <a href="#">Partners</a>
+        <a href="#">Affiliates</a>
+        <a href="#">FAQs</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Legal & Accessibility</h4>
+        <a href="#">Accessibility support</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms</a>
+    </div>
+</div>
+
+  <script>
+    // learners
+    const slider = document.getElementById('slider');
+
+    function scrollSlider(direction) {
+      const scrollAmount = 320; // card width + gap
+      slider.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+    }
+
+
+    // Modal JS login signin
+    const modal = document.getElementById("loginModal");
+    const openBtn = document.getElementById("openLoginModal");
+    const closeBtn = document.querySelector(".close");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+    window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; }
+
+    // signin
+    // Modal JS login signin
+    const smodal = document.getElementById("signinModal");
+    const sopenBtn = document.getElementById("opensigninModal");
+    const scloseBtn = document.querySelector(".signinclose");
+
+    sopenBtn.onclick = () => smodal.style.display = "flex";
+    scloseBtn.onclick = () => smodal.style.display = "none";
+    window.onclick = (e) => { if (e.target === smodal) smodal.style.display = "none"; }
+  </script>
+
+</body>
+</html>

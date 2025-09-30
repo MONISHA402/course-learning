@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 10px 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo img {
+
+  margin-right: 0;
+}
+
+.search-box input {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+/* dropdown course */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  left:-1000px;
+  top: 30px;
+  background: white;
+  width: 1100px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  z-index: 100;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.mega-menu {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.mega-menu h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.mega-menu a {
+  display: block;
+  color: #333;
+  font-size: 14px;
+  margin: 4px 0;
+  text-decoration: none;
+}
+
+.mega-menu a:hover {
+  color: green;
+}
+
+.nav-buttons .btn {
+  margin-left: 10px;
+  text-decoration: none;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  background-color: green;
+  color: white;
+}
+
+.login {
+  
+  border: 1px solid green;
+  cursor: pointer;
+}
+
+.signup {
+  background: green;
+  color: white;
+  border: 1px solid green;
+}
+/* login  */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #0066b2;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  max-width: 800px;
+  width: 90%;
+}
+
+.close,.signinclose {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+.modal-container {
+  display: flex;
+  gap: 20px;
+}
+
+.modal-left img {
+  width: 250px;
+}
+
+.modal-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.modal-right h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.modal-right input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.continue-btn {
+  background: #008c45;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.divider {
+  text-align: center;
+  margin: 10px 0;
+  color: white;
+  font-size: 14px;
+  position: relative;
+}
+
+.divider::before, .divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 30%;
+  height: 1px;
+  background: white;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.social-login {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.social-btn {
+  background: white;
+  border: none;
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.signup-text {
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: lightgreen;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* contact */
+
+    h2 {
+      margin-top: 30px;
+      font-size: 2.4rem;
+      text-align: center;
+    }
+
+    .contact-box {
+      display: inline-block;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px 25px;
+      margin: 20px 0;
+      line-height: 1.6;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+      margin-left: 650px;
+    }
+
+    .contact-box a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .office-section {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 40px 0;
+      flex-wrap: wrap;
+    }
+
+    .office-card {
+      max-width: 450px;
+      text-align: center;
+    }
+
+    .office-card img {
+      width: 300px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .office-card p {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .origins-section {
+      max-width: 600px;
+      margin: 0 auto 50px;
+      line-height: 1.6;
+      font-size: 15px;
+      color: #444;
+    }
+
+    /* footer */
+   .footer {
+        background-color: #0b6a32;
+        color: white;
+        padding: 40px 60px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .footer-column {
+        min-width: 180px;
+        margin-bottom: 20px;
+    }
+
+    .footer-column h4 {
+        margin-bottom: 10px;
+        font-size: 1.6rem;
+        font-weight: bold;
+    }
+
+    .footer-column a {
+        display: block;
+        color: white;
+        font-size: 1.1rem;
+        text-decoration: none;
+        margin-bottom: 6px;
+    }
+
+    .footer-column a:hover {
+        text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+<!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="image/IMG_20250630_203827_175-removebg-preview.png" alt="Webwave Logo" style="width: 200px;height: 110px;">
+        
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search courses">
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+
+        <!-- Courses with dropdown -->
+        <div class="dropdown">
+          <a href="course.html" class="dropbtn">Courses</a>
+          <div class="dropdown-content">
+            <div class="mega-menu">
+              <div>
+                <h4>Explore Roles</h4>
+                <a href="#">Data Analyst</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Cyber Security Analyst</a>
+                <a href="#">Data Scientist</a>
+                <a href="#">Business Intelligence Analyst</a>
+                <a href="#">Digital Marketing Specialist</a>
+                <a href="#">UI / UX Designer</a>
+                <a href="#">Machine Learning Engineer</a>
+                <a href="#">Social Media Specialist</a>
+                <a href="#">Computer Support Specialist</a>
+              </div>
+
+              <div>
+                <h4>Explore Categories</h4>
+                <a href="#">Business</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Life Sciences</a>
+                <a href="#">Physical Science and Engineering</a>
+                <a href="#">Personal Development</a>
+                <a href="#">Social Sciences</a>
+                <a href="#">Language Learning</a>
+                <a href="#">Arts and Humanities</a>
+              </div>
+
+              <div>
+                <h4>Earn a professional certificate</h4>
+                <a href="#">Business</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <h4>In-Demand Careers</h4>
+                <a href="#">Data Scientist</a>
+                <a href="#">Full Stack Web Developer</a>
+                <a href="#">Cloud Engineer</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Game Developer</a>
+                <a href="#">See all Career Accelerators</a>
+              </div>
+
+              <div>
+                <h4>Explore Trending Skills</h4>
+                <a href="#">Python</a>
+                <a href="#">Artificial Intelligence</a>
+                <a href="#">Excel</a>
+                <a href="#">Machine Learning</a>
+                <a href="#">SQL</a>
+                <a href="#">Project Management</a>
+                <a href="#">Power BI</a>
+                <a href="#">Marketing</a>
+                
+                <h4>Subjects</h4>
+                <a href="#">Cloud computing</a>
+                <a href="#">Code foundations</a>
+                <a href="#">Cybersecurity</a>
+                <a href="#">Data visualization</a>
+                <a href="#">Developer tools</a>
+                <a href="#">DevOps</a>
+                <a href="#">Game development</a>
+                <a href="#">Math</a>
+                <a href="#">Mobile development</a>
+                <a href="#">Web design</a>
+                <a href="#">Web development</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="live.html">Live Learning</a>
+        <a href="planandpricing.html">Plans & Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-buttons">
+        <a href="#" id="openLoginModal"  class="btn login">Log In</a>
+        <a href="#" id="opensigninModal"  class="btn signup">Sign Up</a>
+      </div>
+    </div>
+
+      <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="image/image.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>Log in to continue your learning journey</h2>
+
+          <input type="email" placeholder="Enter email" required>
+
+          <button class="continue-btn">
+            📧 Continue With Mail
+          </button>
+
+          <div class="divider">
+            <span>Other Log in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+          <p class="signup-text">
+            Don’t Have an account? <a href="#">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- sign in Modal -->
+  <div id="signinModal" class="modal">
+    <div class="modal-content">
+      <span class="signinclose">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="image/image.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>sign in to continue your learning journey</h2>
+
+          <label for="First Name">First Name*</label><br>
+          <input type="text" placeholder="Enter the First Name" required>
+
+          <label for="Last Name">Last Name*</label><br>
+          <input type="text" placeholder="Enter the Last Name" required>
+
+          <label for="Email">Email*</label><br>
+          <input type="email" placeholder="Enter Email id" required>
+
+          <button class="continue-btn">
+            Sign In
+          </button>
+           <p class="signup-text">
+            Already  Have an account? <a href="#">Login</a>
+          </p>
+          <div class="divider">
+            <span>Other Sign in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+         
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </header>
+
+  <h2>Contact us</h2>
+  <p style="text-align: center;font-size: 1.5rem;">The quickest way to get in touch with us is by using the contact information below.</p>
+
+  <div class="contact-box">
+    <p>Contact: <a href="tel:287759326">287759326</a></p>
+    <p>Email: <a href="mailto:support@webwave.cpm">support@webwave.cpm</a></p>
+    <p><a href="#">Help Centre</a></p>
+  </div>
+
+  <h2>Our Office</h2>
+
+  <div class="office-section">
+    <div class="office-card">
+      <img src="image/office-locations-mumbai.jpg" alt="Mumbai Office">
+      <p>Mumbai, India</p>
+    </div>
+
+    <div class="office-card">
+      <img src="image/Gurgaon-480x350.png" alt="San Francisco Office">
+      <p>San Francisco, CA</p>
+    </div>
+
+    <div class="office-card">
+      <img src="image/san-francisco-460x350.jpeg" alt="Gurgaon Office">
+      <p>Gurgaon, India</p>
+    </div>
+  </div>
+
+  <h2>Our origins</h2>
+
+  <div class="origins-section">
+    <p>
+      Growing up in a small Turkish village, Udemy founder Eren Bali had few educational opportunities — until he got a computer.
+      Fueled by his dream to compete in mathematics, he used the internet to learn his way to a silver medal in the International Math Olympiad.
+    </p>
+    <p>
+      After learning online changed his life, Eren partnered with co-founders Oktay Caglar and Gagan Biyani to achieve a common goal:
+      to make quality education accessible to all.
+    </p>
+  </div>
+<!-- footer -->
+ <div class="footer">
+
+    <div class="footer-column">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>In-Demand courses</h4>
+        <a href="#">Data Scientist</a>
+        <a href="#">Data Analyst</a>
+        <a href="#">Cloud Engineer</a>
+        <a href="#">Product Manager</a>
+        <a href="#">Digital Marketer</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Subjects</h4>
+        <a href="#">IT · Computing</a>
+        <a href="#">Data Science</a>
+        <a href="#">Business</a>
+        <a href="#">Language Learning</a>
+        <a href="#">Personal Development</a>
+        <a href="#">Arts · Humanities</a>
+        <a href="#">Social Sciences</a>
+        <a href="#">Health</a>
+        <a href="#">Math · Logic</a>
+        <a href="#">Web Development</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Discover Websense</h4>
+        <a href="#">Teach on Websense</a>
+        <a href="#">Get the app</a>
+        <a href="#">Help center</a>
+        <a href="#">Partners</a>
+        <a href="#">Affiliates</a>
+        <a href="#">FAQs</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Legal & Accessibility</h4>
+        <a href="#">Accessibility support</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms</a>
+    </div>
+</div>
+
+  <script>
+    // learners
+    const slider = document.getElementById('slider');
+
+    function scrollSlider(direction) {
+      const scrollAmount = 320; // card width + gap
+      slider.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+    }
+
+
+    // Modal JS login signin
+    const modal = document.getElementById("loginModal");
+    const openBtn = document.getElementById("openLoginModal");
+    const closeBtn = document.querySelector(".close");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+    window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; }
+
+    // signin
+    // Modal JS login signin
+    const smodal = document.getElementById("signinModal");
+    const sopenBtn = document.getElementById("opensigninModal");
+    const scloseBtn = document.querySelector(".signinclose");
+
+    sopenBtn.onclick = () => smodal.style.display = "flex";
+    scloseBtn.onclick = () => smodal.style.display = "none";
+    window.onclick = (e) => { if (e.target === smodal) smodal.style.display = "none"; }
+  </script>
+
+</body>
+</html>

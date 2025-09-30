@@ -1,0 +1,802 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 10px 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo img {
+
+  margin-right: 0;
+}
+
+.search-box input {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+/* dropdown course */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  left:-1000px;
+  top: 30px;
+  background: white;
+  width: 1100px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  z-index: 100;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.mega-menu {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.mega-menu h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.mega-menu a {
+  display: block;
+  color: #333;
+  font-size: 14px;
+  margin: 4px 0;
+  text-decoration: none;
+}
+
+.mega-menu a:hover {
+  color: green;
+}
+
+.nav-buttons .btn {
+  margin-left: 10px;
+  text-decoration: none;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  background-color: green;
+  color: white;
+}
+
+.login {
+  
+  border: 1px solid green;
+  cursor: pointer;
+}
+
+.signup {
+  background: green;
+  color: white;
+  border: 1px solid green;
+}
+/* login  */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #0066b2;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  max-width: 800px;
+  width: 90%;
+}
+
+.close,.signinclose {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+.modal-container {
+  display: flex;
+  gap: 20px;
+}
+
+.modal-left img {
+  width: 250px;
+}
+
+.modal-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.modal-right h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.modal-right input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.continue-btn {
+  background: #008c45;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.divider {
+  text-align: center;
+  margin: 10px 0;
+  color: white;
+  font-size: 14px;
+  position: relative;
+}
+
+.divider::before, .divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 30%;
+  height: 1px;
+  background: white;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.social-login {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.social-btn {
+  background: white;
+  border: none;
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.signup-text {
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: lightgreen;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #3498db;
+  color: white;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+  height: 500px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+}
+
+.start-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #007f3f;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.start-btn:hover {
+  background: #006633;
+}
+
+/* Hero Image */
+.hero-section img {
+  max-width: 520px;
+  border-radius: 8px;
+}
+/* hero clip design */
+.hero-section {
+  position: relative;
+  background: #2d9cdb; /* Blue background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Green Arc Shape */
+.shape {
+  position: absolute;
+  width: 600px;
+  height: 700px;
+  background: #007a33; /* Green color */
+  border-radius: 50%;
+  clip-path: polygon(47% 22%, 60% 13%, 100% 61%, 46% 94%, 6% 45%, 16% 34%, 49% 77%, 77% 60%);
+  transform: rotate(-45deg);
+  right: 0;
+  top: 50%;
+  translate: 0 -50%;
+  z-index: 1;
+}
+
+/* Person Image */
+.person {
+  position: relative;
+  z-index: 2;
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+/* career img animation */
+.career-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.career-section h2 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.career-section p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Container with smooth horizontal scroll animation */
+.card-container {
+  margin: auto;
+  overflow: hidden;
+  width:100%;
+  max-width:1500px;
+  position: relative;
+  
+}
+.card-track{
+   display: flex;
+   width:calc(550px*6);
+   gap:25px;
+   animation: scroll 10s linear infinite;
+}
+.card-container::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for clean look */
+}
+/* Infinite scroll animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Individual Card */
+.career-card {
+  width: 350px;
+  height:350px;
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* Hover animation */
+.career-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.career-card img {
+  width: 100%;
+  height: 250px;
+  background-color: #4985ec;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.career-card h3 {
+  margin: 5px 0;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  
+  padding-top: 8px;
+}
+/* learners */
+
+.course-card {
+      background: white;
+      flex: 0 0 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    
+.section-container {
+  position: relative;
+  padding: 30px;
+  background: #5f6bf2;
+}
+.course-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* hide scrollbar in Firefox */
+}
+.course-slider::-webkit-scrollbar {
+  display: none; /* hide scrollbar in Chrome/Safari */
+}
+.course-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.course-card .content {
+  padding: 10px;
+}
+
+.nav-btn.prev {
+  left: 10px;
+}
+
+.nav-btn.next {
+  right: 10px;
+}
+
+.nav-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+.btn {
+  display: inline-block;
+  padding: 18px 36px;
+  border-radius: 20px;
+  background: #009245;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+.btn.best {
+  background:  #009245;
+  padding: 18px 36px;
+  border-radius: 30px;
+  color: white;
+}  
+.btn.premium {
+  background: #005eff;
+  padding: 18px 36px;
+  border-radius: 30px;
+  color: white;
+}    
+
+/* Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  border: none;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #333;
+ 
+}
+
+.nav-btn.prev {
+  left: 10px;
+}
+
+.nav-btn.next {
+  right: 10px;
+}
+/* search */
+    h2 {
+      text-align: center;
+      font-size: 1.5rem;
+      margin: 30px 0 15px;
+    }
+
+    /* Search Bar */
+    .search-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 20px;
+      max-width: 1100px;
+      background: #fff;
+      border: 2px solid #ccc;
+      border-radius: 50px;
+      padding: 10px 20px;
+    }
+
+    .search-container input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    .search-container i {
+      color: #666;
+      margin-right: 10px;
+    }
+
+    /* Category Pills */
+    .category-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .category-row .pill {
+      background: #007a3d;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+     
+
+    .category-row .pill:hover {
+      background: #005d2e;
+    }
+
+    /* Card Section */
+    .info-card {
+      max-width: 90%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .info-text {
+      flex: 1;
+      font-size: 1.2rem;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+
+    .info-image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .info-image img {
+      width: 400px;
+      z-index: 2;
+      position: relative;
+    }
+
+    /* Green Semi Circle */
+    .info-image::before {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: #007a3d;
+      border-radius: 50%;
+      z-index: 1;
+      right: 130px;
+      top: 30px;
+      clip-path: polygon(50% 0, 100% 0, 100% 100%, 50% 100%);
+    }
+
+    @media (max-width: 768px) {
+      .info-card {
+        flex-direction: column;
+        text-align: center;
+      }
+      .info-image::before {
+        right: 50%;
+        transform: translateX(50%);
+      }
+    }
+/* plans for you */
+ /* Container for Pricing Cards */
+    .pricing-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-width: 1500px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* Pricing Card */
+    .pricing-card {
+      background: #0066A2;
+      color: #fff;
+      flex: 1;
+      min-width: 280px;
+      max-width: 450px;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .pricing-card h3 {
+      font-size: 1.9rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .description {
+      font-size: 1.0rem;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+
+    .features li {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .features li::before {
+      content: "✔";
+      margin-right: 10px;
+      color: white;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background: white;
+      color: #0066A2;
+      font-weight: bold;
+      padding: 12px 0;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #004d78;
+      color: white;
+    }
+
+    /* Highlighted Button (Green for middle plan) */
+    .highlight {
+      background: #007a3d;
+      color: white;
+    }
+
+    .highlight:hover {
+      background: #005d2e;
+    }
+
+    @media (max-width: 900px) {
+      .pricing-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    /* see what others achived */
+      .container {
+        background: #00a651;
+        padding: 30px;
+        border-radius: 6px;
+    }
+
+    .cards {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        background: white;
+        width: 300px;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .card .icon {
+        background: #009245;
+        color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        font-size: 1.3rem;
+        color: #555;
+        line-height: 1.4em;
+        margin-bottom: 20px;
+    }
+
+    .card a {
+        display: block;
+        margin-top: 10px;
+        font-size:0.9rem;
+        color: #007bff;
+        text-decoration: none;
+    }
+
+    .card a:hover {
+        text-decoration: underline;
+    }
+/* footer */
+   .footer {
+        background-color: #0b6a32;
+        color: white;
+        padding: 40px 60px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .footer-column {
+        min-width: 180px;
+        margin-bottom: 20px;
+    }
+
+    .footer-column h4 {
+        margin-bottom: 10px;
+        font-size: 1.6rem;
+        font-weight: bold;
+    }
+
+    .footer-column a {
+        display: block;
+        color: white;
+        font-size: 1.1rem;
+        text-decoration: none;
+        margin-bottom: 6px;
+    }
+
+    .footer-column a:hover {
+        text-decoration: underline;
+    }

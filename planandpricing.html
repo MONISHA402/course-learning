@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Page</title>
+  <link rel="stylesheet" href="css/planandoricing.css">
+  
+</head>
+<body>
+<!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="image/IMG_20250630_203827_175-removebg-preview.png" style="width: 100px;height:80px;"alt="Webwave Logo">
+        
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search courses">
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+
+        <!-- Courses with dropdown -->
+        <div class="dropdown">
+          <a href="course.html" class="dropbtn">Courses</a>
+          <div class="dropdown-content">
+            <div class="mega-menu">
+              <div>
+                <h4>Explore Roles</h4>
+                <a href="#">Data Analyst</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Cyber Security Analyst</a>
+                <a href="#">Data Scientist</a>
+                <a href="#">Business Intelligence Analyst</a>
+                <a href="#">Digital Marketing Specialist</a>
+                <a href="#">UI / UX Designer</a>
+                <a href="#">Machine Learning Engineer</a>
+                <a href="#">Social Media Specialist</a>
+                <a href="#">Computer Support Specialist</a>
+              </div>
+
+              <div>
+                <h4>Explore Categories</h4>
+                <a href="#">Business</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Life Sciences</a>
+                <a href="#">Physical Science and Engineering</a>
+                <a href="#">Personal Development</a>
+                <a href="#">Social Sciences</a>
+                <a href="#">Language Learning</a>
+                <a href="#">Arts and Humanities</a>
+              </div>
+
+              <div>
+                <h4>Earn a professional certificate</h4>
+                <a href="#">Business</a>
+                <a href="#">Computer Science</a>
+                <a href="#">Data Science</a>
+                <a href="#">Information Technology</a>
+                <h4>In-Demand Careers</h4>
+                <a href="#">Data Scientist</a>
+                <a href="#">Full Stack Web Developer</a>
+                <a href="#">Cloud Engineer</a>
+                <a href="#">Project Manager</a>
+                <a href="#">Game Developer</a>
+                <a href="#">See all Career Accelerators</a>
+              </div>
+
+              <div>
+                <h4>Explore Trending Skills</h4>
+                <a href="#">Python</a>
+                <a href="#">Artificial Intelligence</a>
+                <a href="#">Excel</a>
+                <a href="#">Machine Learning</a>
+                <a href="#">SQL</a>
+                <a href="#">Project Management</a>
+                <a href="#">Power BI</a>
+                <a href="#">Marketing</a>
+                
+                <h4>Subjects</h4>
+                <a href="#">Cloud computing</a>
+                <a href="#">Code foundations</a>
+                <a href="#">Cybersecurity</a>
+                <a href="#">Data visualization</a>
+                <a href="#">Developer tools</a>
+                <a href="#">DevOps</a>
+                <a href="#">Game development</a>
+                <a href="#">Math</a>
+                <a href="#">Mobile development</a>
+                <a href="#">Web design</a>
+                <a href="#">Web development</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="live.html">Live Learning</a>
+        <a href="planandpricing.html">Plans & Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-buttons">
+        <a href="#" id="openLoginModal"  class="btn login">Log In</a>
+        <a href="#" id="opensigninModal"  class="btn signup">Sign Up</a>
+      </div>
+    </div>
+
+      <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="image/IMG_20250630_210212_057-removebg-preview.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>Log in to continue your learning journey</h2>
+
+          <input type="email" placeholder="Enter email" required>
+
+          <button class="continue-btn">
+            📧 Continue With Mail
+          </button>
+
+          <div class="divider">
+            <span>Other Log in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+          <p class="signup-text">
+            Don’t Have an account? <a href="#">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- sign in Modal -->
+  <div id="signinModal" class="modal">
+    <div class="modal-content">
+      <span class="signinclose">&times;</span>
+
+      <div class="modal-container">
+        <!-- Left Side Illustration -->
+        <div class="modal-left">
+          <img src="login-illustration.png" alt="Login Illustration">
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="modal-right">
+          <h2>sign in to continue your learning journey</h2>
+
+          <label for="First Name">First Name*</label><br>
+          <input type="text" placeholder="Enter the First Name" required>
+
+          <label for="Last Name">Last Name*</label><br>
+          <input type="text" placeholder="Enter the Last Name" required>
+
+          <label for="Email">Email*</label><br>
+          <input type="email" placeholder="Enter Email id" required>
+
+          <button class="continue-btn">
+            Sign In
+          </button>
+           <p class="signup-text">
+            Already  Have an account? <a href="#">Login</a>
+          </p>
+          <div class="divider">
+            <span>Other Sign in Options</span>
+          </div>
+
+          <div class="social-login">
+            <button class="social-btn google">G</button>
+            <button class="social-btn facebook">f</button>
+            <button class="social-btn apple"></button>
+          </div>
+
+         
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </header>
+  <!-- plan -->
+  <h2>Choose a plan for success</h2>
+  <p class="subtitle">
+    Don’t want to buy courses one by one? Pick a plan to help you, your team, or your organisation achieve outcomes faster.
+  </p>
+
+  <div class="plans-container">
+    <!-- Personal Plan -->
+    <div class="plan-card">
+      <div class="header" >
+        <h3>Personal Plan</h3>
+      <small style="color: white; font-size: 0.9rem;">For you • 1 individual</small></div>
+      <p><strong>Starting at ₹850 per month</strong><br>
+      Billed monthly or annually. Cancel anytime.</p>
+      <a href="#" class="btn">Start Subscription</a>
+      <ul>
+        <li>Access to 20,000+ top courses</li>
+        <li>Certification prep</li>
+        <li>Goal-focused recommendations</li>
+        <li>AI-powered coding exercises</li>
+      </ul>
+    </div>
+
+    <!-- Team Plan -->
+    <div class="plan-card">
+      <div class="header" ><h3>Team Plan</h3>
+      <small style="color: white; font-size: 0.9rem;">For your team • 2 to 20 People</small></div>
+      <p><strong>₹1,050 a month per user</strong><br>
+      Billed annually. Cancel anytime.</p>
+      <a href="#" class="btn">Start Subscription</a>
+      <ul>
+        <li>Access to 20,000+ top courses</li>
+        <li>Certification prep</li>
+        <li>Goal-focused recommendations</li>
+        <li>AI-powered coding exercises</li>
+        <li>Analytics & adoption reports</li>
+      </ul>
+    </div>
+
+    <!-- Enterprise Plan -->
+    <div class="plan-card">
+      <div class="header">
+        <h3>Enterprise Plan</h3>
+        <small style="color: white; font-size: 0.9rem;">For your whole organisation • 21+ People</small>
+      </div>
+      <p><strong>Contact sales for pricing</strong><br>
+      <a href="#" class="btn">Request a Demo</a>
+      <ul>
+        <li>Access to 20,000+ top courses</li>
+        <li>Certification prep</li>
+        <li>Goal-focused recommendations</li>
+        <li>AI-powered coding exercises</li>
+        <li>Advanced analytics & insights</li>
+        <li>Dedicated customer success manager</li>
+        <li>Customisable learning paths & SSO</li>
+        <li>International course collection featuring 15 languages</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Trusted By Section -->
+  <div class="trust-section">
+    <p>Trusted by over 16,000 companies and millions of learners around the world</p>
+    <div class="logos">
+      <img src="image/image 2.png" alt="Samsung">
+      <img src="image/image 1.png" alt="Cisco">
+      <img src="image/image 3.png" alt="Ericsson">
+      <img src="image/image 4.png" alt="P&G">
+    </div>
+  </div>
+
+  <!-- Testimonial Section -->
+  <div class="testimonial-section" >
+    <h2>See what others are achieving through learning</h2>
+    <div class="testimonial-container">
+      
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">DS</div>
+          <strong>Diksha</strong>
+        </div>
+        <p>Because of this course, I was able to clear my Java basics and bag my first internship.</p>
+        <a href="#">View this Java course →</a>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">S</div>
+          <strong>Sneka</strong>
+        </div>
+        <p>I would highly recommend this Web Development Bootcamp to anyone interested in growing as a front-end developer.</p>
+        <a href="#">View this Web Development course →</a>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">AK</div>
+          <strong>Anunkumar</strong>
+        </div>
+        <p>It was such a great start for my coding journey and I got my first job through this course.</p>
+        <a href="#">View this Java course →</a>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="testimonial-avatar">S</div>
+          <strong>Surya</strong>
+        </div>
+        <p>This helped me work on multiple projects and build my confidence for real interviews.</p>
+        <a href="#">View this Full Stack course →</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+  <div class="faq-section">
+    <h2>Frequently asked question</h2>
+    <div class="faq-container">
+      
+      <div class="faq-item">
+        <h3>How are courses selected for the plan?</h3>
+        <p>We have a team of experts who review and rate the 20,000+ courses in our marketplace. Our content covers topics in English, Hindi and other languages.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How is personal plan different from buying a course?</h3>
+        <p>The personal plan is a subscription that gives you access to thousands of top-rated courses rather than purchasing them individually.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What languages does enterprise plan have content for?</h3>
+        <p>Our enterprise plan includes international course collections in 15 languages, including English, Spanish, Portuguese, French, German, Arabic, Turkish, Dutch, Polish, Bahasa Indonesia, Chinese (Simplified), and Traditional Chinese.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- footer -->
+ <div class="footer">
+
+    <div class="footer-column">
+        <h4>About</h4>
+        <a href="#">About us</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>In-Demand courses</h4>
+        <a href="#">Data Scientist</a>
+        <a href="#">Data Analyst</a>
+        <a href="#">Cloud Engineer</a>
+        <a href="#">Product Manager</a>
+        <a href="#">Digital Marketer</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Subjects</h4>
+        <a href="#">IT · Computing</a>
+        <a href="#">Data Science</a>
+        <a href="#">Business</a>
+        <a href="#">Language Learning</a>
+        <a href="#">Personal Development</a>
+        <a href="#">Arts · Humanities</a>
+        <a href="#">Social Sciences</a>
+        <a href="#">Health</a>
+        <a href="#">Math · Logic</a>
+        <a href="#">Web Development</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Discover Websense</h4>
+        <a href="#">Teach on Websense</a>
+        <a href="#">Get the app</a>
+        <a href="#">Help center</a>
+        <a href="#">Partners</a>
+        <a href="#">Affiliates</a>
+        <a href="#">FAQs</a>
+    </div>
+
+    <div class="footer-column">
+        <h4>Legal & Accessibility</h4>
+        <a href="#">Accessibility support</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms</a>
+    </div>
+</div>
+
+  <script>
+    // learners
+    const slider = document.getElementById('slider');
+
+    function scrollSlider(direction) {
+      const scrollAmount = 320; // card width + gap
+      slider.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+    }
+
+
+    // Modal JS login signin
+    const modal = document.getElementById("loginModal");
+    const openBtn = document.getElementById("openLoginModal");
+    const closeBtn = document.querySelector(".close");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+    window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; }
+
+    // signin
+    // Modal JS login signin
+    const smodal = document.getElementById("signinModal");
+    const sopenBtn = document.getElementById("opensigninModal");
+    const scloseBtn = document.querySelector(".signinclose");
+
+    sopenBtn.onclick = () => smodal.style.display = "flex";
+    scloseBtn.onclick = () => smodal.style.display = "none";
+    window.onclick = (e) => { if (e.target === smodal) smodal.style.display = "none"; }
+  </script>
+
+
+</body>
+</html>
